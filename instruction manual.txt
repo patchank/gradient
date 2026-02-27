@@ -1,0 +1,24 @@
+#G radient
+##I nstruction Manual
+### Objective: Become the master of the board by strategically placing tiles, collecting tokens, and outsmarting your opponents. The player with the most tokens when all tiles are placed wins the game.
+### Components:
+32 Gradient tiles 
+64 Tokens (8 in each color)
+### Setup:
+Place a Starting Tile in the center of the table.
+Shuffle the Gradient Tiles and deal three to each player.
+Place two tokens on the starting tile.
+### Gameplay:
+A random player starts.
+#### On your turn: 
+a. Place one of your tiles on the board adjacent to at least one tile on the table, ensuring the colors on the sides match adjacent tiles. 
+b. Take one token from each tile your newly placed tile touches.
+c. Place two tokens on the new tile.
+d. Draw a new tile from the stack.
+If placing a tile creates a blocked path (no valid adjacent space for a new tile): Take all tokens from the blocked tile.
+Continue clockwise until all tiles are placed.
+#### End of Game: The game ends when all tiles are on the board. Players count their collected tokens.
+#### Winning: The player with the most tokens wins. 
+
+Short description
+Create a beautiful mosaic while outsmarting your opponents

@@ -1,0 +1,70 @@
+{
+    "tiles": [
+        {
+            "id": "A",
+            "quantity": 1,
+            "vertices": [0,0,0],
+            "sides": ["0-0","0-0","0-0"]
+        },
+        {
+            "id": "B",
+            "quantity": 3,
+            "vertices": [0,0,1],
+            "sides": ["0-0","0-1","1-0"]
+        },
+        {
+            "id": "C",
+            "quantity": 4,
+            "vertices": [0,0,2],   
+            "sides": ["0-0","0-2","2-0"]
+        },
+        {
+            "id": "E",
+            "quantity": 4,
+            "vertices": [0,1,1],
+            "sides": ["0-1","1-1","1-0"]
+        },
+        {
+            "id": "F",
+            "quantity": 3,
+            "vertices": [0,1,2],
+            "sides": ["0-1","1-2","2-0"]
+        },
+        {
+            "id": "H",
+            "quantity": 3,
+            "vertices": [0,2,1],
+            "sides": ["0-2","2-1","1-0"]
+        },
+        {
+            "id": "I",
+            "quantity": 4,
+            "vertices": [0,2,2],
+            "sides": ["0-2","2-2","2-0"]
+        },
+        {
+            "id": "N",
+            "quantity": 1,
+            "vertices": [1,1,1],
+            "sides": ["1-1","1-1","1-1"]
+        },
+        {
+            "id": "O",
+            "quantity": 4,
+            "vertices": [1,1,2],
+            "sides": ["1-1","1-2","2-1"]
+        },
+        {
+            "id": "R",
+            "quantity": 4,
+            "vertices": [1,2,2],
+            "sides": ["1-2","2-2","2-1"]
+        },
+        {
+            "id": "Z",
+            "quantity": 1,
+            "vertices": [2,2,2],
+            "sides": ["2-2","2-2","2-2"]
+        }
+    ]
+}

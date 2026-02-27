@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Games: anyone can create, read, and update (no Auth; players use nickname + sessionStorage id).
+    // Invite code is a field on each game; join looks up by inviteCode.
+    match /games/{gameId} {
+      allow read, write: if true;
+    }
+  }
+}
